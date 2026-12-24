@@ -11,6 +11,7 @@ import java.util.List;
 
 @AllArgsConstructor
 @RestController
+@RequestMapping("api/v1/location")
 public class LocationController {
 
     private final LocationService locationService;
